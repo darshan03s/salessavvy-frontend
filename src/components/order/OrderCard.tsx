@@ -18,7 +18,7 @@ const OrderCard = ({ order }: { order: OrderType }) => {
                 <div className="flex gap-1 items-center w-full py-2">
                     <Badge>{order.price_per_unit}</Badge>
                     <Badge>x {order.quantity}</Badge>
-                    <Badge>Total: {order.total_price}</Badge>
+                    <Badge>Total: &#8377;{order.total_price}</Badge>
                 </div>
             </div>
         </div>
